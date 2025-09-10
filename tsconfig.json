@@ -1,32 +1,18 @@
 {
   "compilerOptions": {
+    // Basic Options
+    "target": "ES2022",
+    "lib": ["ES2022"],
+    "strict": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+
+    // Module Options for Node.js
+    "module": "nodenext",
+    "moduleResolution": "nodenext",
+
     // File Layout
     "rootDir": "./src",
-    "outDir": "./dist",
-
-    // Environment Settings
-    "module": "nodenext",
-    "target": "ES2022",
-    // For nodejs:
-    "lib": ["ES2022"],
-
-    // Other Outputs
-    "sourceMap": true,
-
-    // Stricter Typechecking Options
-    "noUncheckedIndexedAccess": true,
-    "exactOptionalPropertyTypes": true,
-
-    // Style Options
-    "noUnusedLocals": true,
-    "noUnusedParameters": true,
-
-    // Recommended Options
-    "strict": true,
-    "verbatimModuleSyntax": true,
-    "isolatedModules": true,
-    "noUncheckedSideEffectImports": true,
-    "moduleDetection": "force",
-    "skipLibCheck": true,
+    "outDir": "./dist"
   }
 }
