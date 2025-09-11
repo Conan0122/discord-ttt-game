@@ -1,6 +1,6 @@
 import { ActionRowBuilder, ButtonBuilder, ButtonStyle } from "discord.js";
 
-export function createBoard(boardState: string[][]) {
+export function createBoard(boardState: string[][], isGameOver: boolean = false) {
     const components = [];
 
     // Create 3 rows of buttons
@@ -20,6 +20,11 @@ export function createBoard(boardState: string[][]) {
             } else {
                 // Empty square: invisible label, secondary style (grey), enabled
                 button.setLabel("\u200B").setStyle(ButtonStyle.Secondary).setDisabled(false);
+            }
+
+            // If the game is over, disable all buttons
+            if (isGameOver) {
+                button.setDisabled(true);
             }
 
             actionRow.addComponents(button);

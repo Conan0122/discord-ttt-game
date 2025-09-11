@@ -28,7 +28,7 @@ export async function execute(interaction: CommandInteraction) {
 		return;
 	}
 
-	const controls = createControls();
+	const controls = createControls(false);
 	await interaction.reply({
 		content: "Welcome to tic tac toe! Player X's turn.",
 		components: [...board, controls]	// Spread the board rows and add controls
