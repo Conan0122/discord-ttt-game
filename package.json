@@ -9,7 +9,7 @@
     "build": "tsc -p .",
     "start": "node dist/index.ts",
     "register": "tsx scripts/register-commands.ts",
-    "deploy": "tsx src/deploy-commands.ts"
+    "deploy": "tsx deploy-commands.ts"
   },
   "keywords": [],
   "author": "",

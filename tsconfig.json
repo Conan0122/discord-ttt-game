@@ -14,5 +14,6 @@
     // File Layout
     "rootDir": "./src",
     "outDir": "./dist"
-  }
+  },
+  "include": ["src/**/*", "deploy-commands.ts"]
 }
