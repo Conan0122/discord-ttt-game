@@ -5,6 +5,7 @@ import {
 } from "discord.js";
 import { createBoard } from "../utils/board.js";
 import { createNewGame, games } from "../utils/game.js";
+import { createControls } from "../utils/controls.js";
 
 export const data = new SlashCommandBuilder()
 	.setName("start-ttt")
@@ -27,9 +28,10 @@ export async function execute(interaction: CommandInteraction) {
 		return;
 	}
 
+	const controls = createControls();
 	await interaction.reply({
 		content: "Welcome to tic tac toe! Player X's turn.",
-		components: board,
+		components: [...board, controls]	// Spread the board rows and add controls
 	});
 
 	const message = await interaction.fetchReply();
